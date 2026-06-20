@@ -19,7 +19,7 @@ int main(void) {
     rewind(fp);
 
     // TODO: Read one line into buffer using fgets.
-    // result = fgets(<buffer>, <buffer size>, <stream>);
+    result = fgets(buffer, sizeof buffer, fp);
 
     cling_assert(result != NULL, "fgets should read a line");
 
@@ -27,6 +27,8 @@ int main(void) {
     // Hint:
     //  Locate the '\n' character with strcspn(<str>, "\n")
     //  Set buffer[<index>] to null character:
+    unsigned long new_line_index = strcspn(result, "\n");
+    buffer[new_line_index] = 0;
 
     check_str_msg(buffer, "C-lings", "Buffer should contain the input without newline");
 

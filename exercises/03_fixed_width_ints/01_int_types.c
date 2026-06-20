@@ -9,7 +9,7 @@ int main(void) {
 
     // TODO: Change this type to be exactly 64 bits wide.
     // Do not use 'long' or 'long long' directly; use a fixed-width type.
-    int32_t timestamp = 2147483647;
+    int64_t timestamp = 2147483647;
 
     // This assertion checks the size of your type.
     // On most systems, sizeof returns bytes (1 byte = 8 bits).

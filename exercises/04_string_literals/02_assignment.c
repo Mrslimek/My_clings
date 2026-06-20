@@ -11,10 +11,10 @@
  */
 
 int main(void) {
-    char *message = NULL;
+    char *message = "C-lings";
 
     // TODO: Assign the string literal "C-lings" to the 'message' variable
-    message;
+    // message;
 
     cling_assert(message != NULL, "The message pointer should not be NULL.");
     if (message != NULL) {

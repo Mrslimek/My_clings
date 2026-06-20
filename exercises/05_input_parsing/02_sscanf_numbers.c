@@ -13,7 +13,7 @@ int main(void) {
     int parsed = 0;
 
     // TODO: Parse two integers from input using sscanf.
-    // parsed = sscanf(<input>, "<format>", <out1>, <out2>);
+    parsed = sscanf(input, "%d %d", &a, &b);
 
     check_int_msg(parsed, 2, "sscanf should parse two integers");
     check_int_msg(a, 12, "first number should be 12");

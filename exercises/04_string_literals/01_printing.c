@@ -10,7 +10,7 @@
 
 int main(void) {
     // TODO: Fix the string literal by adding double quotes around it
-    printf(Hello, C - lings !\n);
+    printf("Hello, C - lings !\n");
 
     cling_assert(1, "The program should run and print the string.");
 
